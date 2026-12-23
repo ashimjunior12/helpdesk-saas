@@ -10,7 +10,6 @@ how to exercise it with `curl`. Updated as each phase lands.
 - Every response includes an `x-request-id` header for tracing.
 
 Setup (once):
-hhhh
 
 ```bash
 cd backend
